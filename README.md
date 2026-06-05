@@ -1,7 +1,7 @@
-# AI Algorithm Explorer — Lab 12
+# AI Algorithm Explorer
 
 **Echipa DLG** — Homiuc Daniel · Cozma Lavinia · Murgu Georgiana  
-Inteligență Artificială · FIESC · USV Suceava · 2024–2025
+Inteligență Artificială · FIESC · USV Suceava · 2025–2026
 
 ---
 
